@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -31,6 +31,12 @@
   {"date": "2026-11-23", "title": "Attackers used AI hacking tools to trigger unauthorized payments at Indian banks and fintechs", "category": "Attacks run with AI",
    "summary": "India's cyber agency CERT-In says a group it calls Crafty Falcon used AI attack frameworks to break into banks, lenders, and fintech firms, quietly change business records and approval steps, and then push out payments through normal channels. If attackers can edit who approves payments and where money goes, your own payment process becomes the theft tool, so lock down who can change payee details and approval rules.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html"},
+  {"date": "2026-11-23", "title": "An AI coding agent leaked a key that let outsiders download customer prompts at Together AI", "category": "Leaked keys and exposed agents",
+   "summary": "Together AI said one of its AI coding agents put a repository key on GitHub, and an outsider used it to download samples of customer prompts sent to several of its AI models in June and July. If AI agents write or commit code for you, scan their work for keys before it goes public and keep prompt logs locked down.",
+   "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/"},
+  {"date": "2026-11-23", "title": "A hacker steered a jailbroken AI agent to steal an insurer's customers and town hall files", "category": "Attacks run with AI",
+   "summary": "Researchers at SOCRadar say one operator spent nine days giving plain-language orders to a jailbroken AI agent that wrote its own exploits, took an insurer's customer database through an old unpatched flaw, and pulled about 8.6 GB of files from more than a dozen European towns via an IT provider's weak admin password. Old unpatched software and weak passwords are now found and used in hours, not weeks.",
+   "source": "GBHackers on Security", "url": "https://gbhackers.com/jailbroken-ai-agent/"},
   {"date": "2026-11-22", "title": "Intruders at three AI hosting companies secretly read customer prompts for months", "category": "AI apps and vendors leaking data",
    "summary": "Researchers at Dragos planted fake keys inside prompts and found attackers inside three AI inference providers had been reading what customers sent for months, then used the stolen keys to try to break into AWS accounts. OpenRouter dropped the providers from its no-data-retention list. Anything your team pastes into an AI tool can pass through companies you have never heard of, so never put passwords or keys in prompts.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"},
