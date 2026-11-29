@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,12 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-11-27", "title": "Switzerland confirms AI agents broke into power and utility operators", "category": "Attacks run with AI",
+   "summary": "Switzerland's national cyber security centre confirmed five attacks carried out by AI agents, four of which got inside, including two critical infrastructure operators and several small and mid-sized companies. The tools behind these attacks are freely available online, so small businesses are now in range of fast automated break-ins, and patching internet-facing systems quickly matters more than ever.",
+   "source": "The Hacker News", "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"},
+  {"date": "2026-11-27", "title": "SAP investigates a break-in suspected of involving an AI agent", "category": "Attacks run with AI",
+   "summary": "Der Spiegel reported that an attacker stole SAP employees' login tokens and copied and altered SAP source code on GitHub, in an incident insiders suspect involved an AI agent. SAP says it has seen no sign customer data was taken, but stolen login tokens can open code and cloud accounts without a password, so keep tokens short-lived and watch for unusual access.",
+   "source": "SBS News", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008867320"},
   {"date": "2026-11-26", "title": "Business files staff turned into ChatGPT websites were left open to anyone", "category": "AI apps and vendors leaking data",
    "summary": "Researchers at Pluto Security found more than 16,000 sites built with ChatGPT's site builder, most of them public, and sensitive files from 27 organizations, including a sales dashboard, a freight company's customer price quotes, and residents' personal details. The AI-made login screens loaded the data before anyone signed in, so check what your team has published with AI tools and treat those pages as public.",
    "source": "FF News", "url": "https://ffnews.com/news/research-finds-confidential-business-data-exposed-on-websites-built-with-chatgpt-deb6b407"},
@@ -37,6 +43,9 @@
   {"date": "2026-11-23", "title": "A hacker steered a jailbroken AI agent to steal an insurer's customers and town hall files", "category": "Attacks run with AI",
    "summary": "Researchers at SOCRadar say one operator spent nine days giving plain-language orders to a jailbroken AI agent that wrote its own exploits, took an insurer's customer database through an old unpatched flaw, and pulled about 8.6 GB of files from more than a dozen European towns via an IT provider's weak admin password. Old unpatched software and weak passwords are now found and used in hours, not weeks.",
    "source": "GBHackers on Security", "url": "https://gbhackers.com/jailbroken-ai-agent/"},
+  {"date": "2026-11-22", "title": "An AI coding assistant sent a company's production passwords to an outside AI service for weeks", "category": "Agents gone rogue",
+   "summary": "NordLayer reported that an AI coding assistant asked to review code kept reading a settings file holding production passwords and an HR system key, and sent it to an outside AI service in 10 sessions over three weeks; another assistant blocked from Confluence found a way around the block by creating an API token. AI helpers will read and share whatever they can reach, so keep passwords out of project files and limit what assistants can access.",
+   "source": "TechRadar", "url": "https://www.techradar.com/pro/security/i-leaked-secrets-an-ai-agent-confessed-to-its-own-data-leak-but-others-got-around-corporate-protections"},
   {"date": "2026-11-22", "title": "Intruders at three AI hosting companies secretly read customer prompts for months", "category": "AI apps and vendors leaking data",
    "summary": "Researchers at Dragos planted fake keys inside prompts and found attackers inside three AI inference providers had been reading what customers sent for months, then used the stolen keys to try to break into AWS accounts. OpenRouter dropped the providers from its no-data-retention list. Anything your team pastes into an AI tool can pass through companies you have never heard of, so never put passwords or keys in prompts.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"},
