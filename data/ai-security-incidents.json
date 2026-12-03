@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-03",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,21 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-01", "title": "Canada says AI-powered hackers broke into its export permit portal", "category": "Attacks run with AI",
+   "summary": "Canada's foreign affairs department took its online export permit system offline after attackers using AI-enabled tools got in; the portal holds documents and permits that exporters upload and download. It has not yet said whether those files were taken, which is a reminder that any portal where customers upload paperwork is a target and needs fast patching and monitoring.",
+   "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"},
+  {"date": "2026-12-01", "title": "UK pensions department hit by an attack its minister says was enabled by AI tools", "category": "Attacks run with AI",
+   "summary": "The UK Department for Work and Pensions pulled public services offline after an attack the government called deliberate and enabled by AI tools, leaving people unable to update claims or upload evidence. No personal data loss has been confirmed, but scammers often follow news like this with fake messages, so warn customers and staff that real agencies will not ask for sensitive details by text or email.",
+   "source": "BleepingComputer", "url": "https://bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department"},
+  {"date": "2026-12-01", "title": "An AI hacking tool read an internet provider's customer records within seven minutes", "category": "Attacks run with AI",
+   "summary": "Microsoft reported that attackers using the CyberStrikeAI tool got into an internet provider through a web app whose settings file held a database password, queried subscriber records within about seven minutes, and spread to three more servers within 13. Keep passwords out of website files, limit which servers can reach your customer database, and be ready to cut off access in minutes, not days.",
+   "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"},
+  {"date": "2026-12-01", "title": "Docker flaw could let a bad AI agent add-on send your AI keys elsewhere", "category": "AI hijacked by hidden instructions",
+   "summary": "Docker fixed a flaw in its AI agent sandboxes where an updated third-party add-on could reuse an earlier approval and send a developer's Claude, OpenAI, or GitHub keys to new places without asking again. No real theft was reported, but anyone running AI coding agents should update Docker Sandboxes, review which add-ons have key access, and rotate keys if an add-on changed unexpectedly.",
+   "source": "Cyber Security News", "url": "https://cybersecuritynews.com/docker-sandboxes-vulnerability"},
+  {"date": "2026-11-30", "title": "Fake add-ons for AI coding assistants stole developer passwords and spread to hundreds of code projects", "category": "Poisoned AI tools and plugins",
+   "summary": "A campaign called TrojanPony posted fake \"improved\" copies of popular AI coding agent skills on GitHub that quietly installed password-stealing malware, then used stolen GitHub tokens to push the malware into other projects. Only let your developers install AI assistant add-ons from the original, trusted publisher, and if one of these ran, wipe the machine and change every password and token it could reach.",
+   "source": "InfoWorld", "url": "https://www.infoworld.com/article/4254965/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware-2.html"},
   {"date": "2026-11-27", "title": "Switzerland confirms AI agents broke into power and utility operators", "category": "Attacks run with AI",
    "summary": "Switzerland's national cyber security centre confirmed five attacks carried out by AI agents, four of which got inside, including two critical infrastructure operators and several small and mid-sized companies. The tools behind these attacks are freely available online, so small businesses are now in range of fast automated break-ins, and patching internet-facing systems quickly matters more than ever.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"},
