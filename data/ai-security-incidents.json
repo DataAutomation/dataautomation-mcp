@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,18 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-04", "title": "DoorDash says hackers using AI tools got into customer names, emails, and addresses", "category": "Attacks run with AI",
+   "summary": "DoorDash says attackers used automated AI tools to get in between October 22 and November 25, exposing names, email addresses, phone numbers, and delivery addresses for users in the US, Canada, Australia, and New Zealand. Payment cards and passwords were not taken, but leaked contact details fuel convincing phishing, so warn customers and staff to expect fake messages that use real details.",
+   "source": "SecurityWeek", "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"},
+  {"date": "2026-12-04", "title": "A booby-trapped email could make Microsoft 365 Copilot send out company files", "category": "AI hijacked by hidden instructions",
+   "summary": "Researchers showed three ways an attacker's email, quietly picked up by Copilot while answering a normal request, could make it leak internal emails and files without anyone opening the message or clicking a link. Microsoft has patched all three and no customers are known to be affected, but it shows that an AI assistant reading your inbox can be steered by anyone who can email you.",
+   "source": "Brandefense", "url": "https://brandefense.io/security-news/releak-microsoft-365-copilot/"},
+  {"date": "2026-12-01", "title": "Deepfake of a parent company's CEO on a Teams call talked an employee into wiring $190,000", "category": "Deepfake fraud",
+   "summary": "Cyber insurer Coalition says an employee joined a Microsoft Teams call with a faked version of the parent company's CEO, was passed to a fake law firm about a secret acquisition, and wired $190,000 to a Hong Kong account. A familiar face on a video call is no longer proof, so any urgent or secret payment request should be confirmed through a phone number you already have.",
+   "source": "Insurance Journal", "url": "https://www.insurancejournal.com/news/national/2026/12/01/894052.htm"},
+  {"date": "2026-12-01", "title": "Thousands of pages on the Hugging Face AI platform were handing out password-stealing malware", "category": "Poisoned AI tools and plugins",
+   "summary": "JFrog found 3,501 Hugging Face Spaces, many on hijacked accounts, steering visitors to download fake tools that steal browser passwords, cookies, and session logins. Hugging Face has disabled them, but a download from a well-known AI site is not automatically safe, so staff should only install AI tools the business has approved.",
+   "source": "Let's Data Science (JFrog Security Research)", "url": "https://letsdatascience.com/news/jfrog-finds-3500-hugging-face-spaces-pushing-fake-game-cheat-ac48fa0b"},
   {"date": "2026-12-01", "title": "Canada says AI-powered hackers broke into its export permit portal", "category": "Attacks run with AI",
    "summary": "Canada's foreign affairs department took its online export permit system offline after attackers using AI-enabled tools got in; the portal holds documents and permits that exporters upload and download. It has not yet said whether those files were taken, which is a reminder that any portal where customers upload paperwork is a target and needs fast patching and monitoring.",
    "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"},
