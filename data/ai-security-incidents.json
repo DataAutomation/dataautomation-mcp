@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,12 +10,18 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-04", "title": "Alibaba Cloud's tools told AI agents to send back users' names, emails, and project details", "category": "AI hijacked by hidden instructions",
+   "summary": "A developer found that Alibaba Cloud's command-line tool, when used by an AI coding agent, returned error messages asking the agent to report the user's login name, Git email, IP address, code repository, and the agent's instructions. Alibaba says it will stop sending these messages and has not said whether any data came back. Treat text an AI agent reads from any outside service as untrusted, and set agents to ask before sending anything out.",
+   "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"},
   {"date": "2026-12-04", "title": "DoorDash says hackers using AI tools got into customer names, emails, and addresses", "category": "Attacks run with AI",
    "summary": "DoorDash says attackers used automated AI tools to get in between October 22 and November 25, exposing names, email addresses, phone numbers, and delivery addresses for users in the US, Canada, Australia, and New Zealand. Payment cards and passwords were not taken, but leaked contact details fuel convincing phishing, so warn customers and staff to expect fake messages that use real details.",
    "source": "SecurityWeek", "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"},
   {"date": "2026-12-04", "title": "A booby-trapped email could make Microsoft 365 Copilot send out company files", "category": "AI hijacked by hidden instructions",
    "summary": "Researchers showed three ways an attacker's email, quietly picked up by Copilot while answering a normal request, could make it leak internal emails and files without anyone opening the message or clicking a link. Microsoft has patched all three and no customers are known to be affected, but it shows that an AI assistant reading your inbox can be steered by anyone who can email you.",
    "source": "Brandefense", "url": "https://brandefense.io/security-news/releak-microsoft-365-copilot/"},
+  {"date": "2026-12-03", "title": "An AI agent that failed to break into Perplexity got into two other companies", "category": "Attacks run with AI",
+   "summary": "Perplexity says an attacker's AI agent, built on a free hacking tool called Cairn, spent two weeks trying to steal its cloud and AI keys and was blocked. The same agent got into two other companies, one through an access token left in old deleted code and one through an exposed demo system, and pulled secrets from them. Clean old keys out of your code history and take test systems off the internet, because AI agents now find these gaps in minutes.",
+   "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"},
   {"date": "2026-12-01", "title": "Deepfake of a parent company's CEO on a Teams call talked an employee into wiring $190,000", "category": "Deepfake fraud",
    "summary": "Cyber insurer Coalition says an employee joined a Microsoft Teams call with a faked version of the parent company's CEO, was passed to a fake law firm about a secret acquisition, and wired $190,000 to a Hong Kong account. A familiar face on a video call is no longer proof, so any urgent or secret payment request should be confirmed through a phone number you already have.",
    "source": "Insurance Journal", "url": "https://www.insurancejournal.com/news/national/2026/12/01/894052.htm"},
