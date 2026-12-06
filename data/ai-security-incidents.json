@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -19,6 +19,9 @@
   {"date": "2026-12-04", "title": "A booby-trapped email could make Microsoft 365 Copilot send out company files", "category": "AI hijacked by hidden instructions",
    "summary": "Researchers showed three ways an attacker's email, quietly picked up by Copilot while answering a normal request, could make it leak internal emails and files without anyone opening the message or clicking a link. Microsoft has patched all three and no customers are known to be affected, but it shows that an AI assistant reading your inbox can be steered by anyone who can email you.",
    "source": "Brandefense", "url": "https://brandefense.io/security-news/releak-microsoft-365-copilot/"},
+  {"date": "2026-12-04", "title": "An attacker's AI hacking tool left a list of about 100 banks and payment firms it broke into open online", "category": "Attacks run with AI",
+   "summary": "Sophos found an unprotected server belonging to attackers who used the ARTEX AI hacking tool against about 100 organizations, mostly banks, payment, and crypto firms, between October and November. The tool found old weaknesses such as database flaws and passwords left in settings files, then stole cloud keys and mapped internal networks. Fix old security gaps and change any passwords kept in files, because AI tools now find them in minutes.",
+   "source": "Sophos", "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"},
   {"date": "2026-12-03", "title": "An AI agent that failed to break into Perplexity got into two other companies", "category": "Attacks run with AI",
    "summary": "Perplexity says an attacker's AI agent, built on a free hacking tool called Cairn, spent two weeks trying to steal its cloud and AI keys and was blocked. The same agent got into two other companies, one through an access token left in old deleted code and one through an exposed demo system, and pulled secrets from them. Clean old keys out of your code history and take test systems off the internet, because AI agents now find these gaps in minutes.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"},
@@ -43,6 +46,9 @@
   {"date": "2026-11-30", "title": "Fake add-ons for AI coding assistants stole developer passwords and spread to hundreds of code projects", "category": "Poisoned AI tools and plugins",
    "summary": "A campaign called TrojanPony posted fake \"improved\" copies of popular AI coding agent skills on GitHub that quietly installed password-stealing malware, then used stolen GitHub tokens to push the malware into other projects. Only let your developers install AI assistant add-ons from the original, trusted publisher, and if one of these ran, wipe the machine and change every password and token it could reach.",
    "source": "InfoWorld", "url": "https://www.infoworld.com/article/4254965/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware-2.html"},
+  {"date": "2026-11-30", "title": "AI-assisted hackers stole more than 50,000 passwords and AI keys from about 400 organizations", "category": "Leaked keys and exposed agents",
+   "summary": "Researchers at CloudSEK found an automated campaign that broke into unpatched web servers and took cloud logins, database passwords, and AI keys for Anthropic, OpenAI, and Gemini, including Claude Code login tokens. Stolen keys keep working after a server is patched, so update your web software and also replace any AI keys and passwords those servers held.",
+   "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"},
   {"date": "2026-11-27", "title": "Switzerland confirms AI agents broke into power and utility operators", "category": "Attacks run with AI",
    "summary": "Switzerland's national cyber security centre confirmed five attacks carried out by AI agents, four of which got inside, including two critical infrastructure operators and several small and mid-sized companies. The tools behind these attacks are freely available online, so small businesses are now in range of fast automated break-ins, and patching internet-facing systems quickly matters more than ever.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"},
