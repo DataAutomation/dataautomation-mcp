@@ -19,7 +19,7 @@
   {"date": "2026-12-04", "title": "A booby-trapped email could make Microsoft 365 Copilot send out company files", "category": "AI hijacked by hidden instructions",
    "summary": "Researchers showed three ways an attacker's email, quietly picked up by Copilot while answering a normal request, could make it leak internal emails and files without anyone opening the message or clicking a link. Microsoft has patched all three and no customers are known to be affected, but it shows that an AI assistant reading your inbox can be steered by anyone who can email you.",
    "source": "Brandefense", "url": "https://brandefense.io/security-news/releak-microsoft-365-copilot/"},
-  {"date": "2026-12-04", "title": "An attacker's AI hacking tool left a list of about 100 banks and payment firms it broke into open online", "category": "Attacks run with AI",
+  {"date": "2026-12-04", "title": "An attacker's AI hacking tool left its notes on about 100 targeted banks and payment firms open online", "category": "Attacks run with AI",
    "summary": "Sophos found an unprotected server belonging to attackers who used the ARTEX AI hacking tool against about 100 organizations, mostly banks, payment, and crypto firms, between October and November. The tool found old weaknesses such as database flaws and passwords left in settings files, then stole cloud keys and mapped internal networks. Fix old security gaps and change any passwords kept in files, because AI tools now find them in minutes.",
    "source": "Sophos", "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"},
   {"date": "2026-12-03", "title": "An AI agent that failed to break into Perplexity got into two other companies", "category": "Attacks run with AI",
