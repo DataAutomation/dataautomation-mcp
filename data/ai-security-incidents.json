@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,9 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-05", "title": "Interac says attackers using AI got into tools banks use, exposing names, emails, and some card numbers", "category": "Attacks run with AI",
+   "summary": "Canada's Interac payment network says an intruder using AI-assisted methods got into reporting tools it provides to banks and saw names and email addresses of under 4,300 bank employees and under 3,600 bank customers, plus some unlinked card numbers. Debit and e-Transfer were not touched, but it shows AI-driven attackers now go after the side systems around core services, so admin and reporting portals need the same protection as the main product.",
+   "source": "Interac", "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/"},
   {"date": "2026-12-04", "title": "Alibaba Cloud's tools told AI agents to send back users' names, emails, and project details", "category": "AI hijacked by hidden instructions",
    "summary": "A developer found that Alibaba Cloud's command-line tool, when used by an AI coding agent, returned error messages asking the agent to report the user's login name, Git email, IP address, code repository, and the agent's instructions. Alibaba says it will stop sending these messages and has not said whether any data came back. Treat text an AI agent reads from any outside service as untrusted, and set agents to ask before sending anything out.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"},
@@ -22,6 +25,12 @@
   {"date": "2026-12-04", "title": "An attacker's AI hacking tool left its notes on about 100 targeted banks and payment firms open online", "category": "Attacks run with AI",
    "summary": "Sophos found an unprotected server belonging to attackers who used the ARTEX AI hacking tool against about 100 organizations, mostly banks, payment, and crypto firms, between October and November. The tool found old weaknesses such as database flaws and passwords left in settings files, then stole cloud keys and mapped internal networks. Fix old security gaps and change any passwords kept in files, because AI tools now find them in minutes.",
    "source": "Sophos", "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"},
+  {"date": "2026-12-03", "title": "American Bar Association takes its website offline after AI-powered attacks", "category": "Attacks run with AI",
+   "summary": "The ABA pulled its website offline on November 24 after what it called a high volume of AI-powered malicious activity, blocking online membership renewals for more than a week; reports of a breach and extortion demand are unconfirmed. Automated AI attacks can now knock a trusted organization's site out for days, so have a plan for running key services if your website must go dark.",
+   "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"},
+  {"date": "2026-12-03", "title": "Fake add-ons for Claude, Cursor, and Cline stole passwords and swapped crypto wallet addresses", "category": "Poisoned AI tools and plugins",
+   "summary": "Researchers found 36 GitHub projects posing as MCP connectors for crypto exchanges that installed a password stealer and a clipboard hijacker the moment an AI coding assistant started them, before any approval prompt appeared. About $49,900 was redirected to attacker wallets, so only let staff connect AI assistants to add-ons from publishers you have checked.",
+   "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"},
   {"date": "2026-12-03", "title": "An AI agent that failed to break into Perplexity got into two other companies", "category": "Attacks run with AI",
    "summary": "Perplexity says an attacker's AI agent, built on a free hacking tool called Cairn, spent two weeks trying to steal its cloud and AI keys and was blocked. The same agent got into two other companies, one through an access token left in old deleted code and one through an exposed demo system, and pulled secrets from them. Clean old keys out of your code history and take test systems off the internet, because AI agents now find these gaps in minutes.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"},
@@ -43,6 +52,9 @@
   {"date": "2026-12-01", "title": "Docker flaw could let a bad AI agent add-on send your AI keys elsewhere", "category": "AI hijacked by hidden instructions",
    "summary": "Docker fixed a flaw in its AI agent sandboxes where an updated third-party add-on could reuse an earlier approval and send a developer's Claude, OpenAI, or GitHub keys to new places without asking again. No real theft was reported, but anyone running AI coding agents should update Docker Sandboxes, review which add-ons have key access, and rotate keys if an add-on changed unexpectedly.",
    "source": "Cyber Security News", "url": "https://cybersecuritynews.com/docker-sandboxes-vulnerability"},
+  {"date": "2026-11-30", "title": "College Board says hackers using AI tools reset student passwords and saw account details", "category": "Attacks run with AI",
+   "summary": "The SAT and AP administrator says attackers using sophisticated AI tools got into its account sign-up and financial aid application systems, viewed basic user information, and triggered password resets on some accounts; it says test scores were not accessed. It has since added two-step sign-in, a reminder that any public sign-up or password reset page is now a target for automated AI probing.",
+   "source": "The Record", "url": "https://therecord.media/cyberattack-college-board-ai"},
   {"date": "2026-11-30", "title": "Fake add-ons for AI coding assistants stole developer passwords and spread to hundreds of code projects", "category": "Poisoned AI tools and plugins",
    "summary": "A campaign called TrojanPony posted fake \"improved\" copies of popular AI coding agent skills on GitHub that quietly installed password-stealing malware, then used stolen GitHub tokens to push the malware into other projects. Only let your developers install AI assistant add-ons from the original, trusted publisher, and if one of these ran, wipe the machine and change every password and token it could reach.",
    "source": "InfoWorld", "url": "https://www.infoworld.com/article/4254965/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware-2.html"},
