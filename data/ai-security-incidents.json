@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,15 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-10", "title": "Hackers ran a free AI attack tool against more than 50 organizations, including government systems", "category": "Attacks run with AI",
+   "summary": "Zscaler says a Chinese-speaking group used Cairn, a free AI hacking framework, to run AI agents against more than 50 organizations in Taiwan and Southeast Asia from September to November, getting into a government personnel platform and an immigration app and using an unknown flaw in a Microsoft reporting server. A handful of people steering AI agents can now hit dozens of targets at once, so systems you rarely look at, like reporting and admin servers, need patches and monitoring too.",
+   "source": "GBHackers (Zscaler ThreatLabz)", "url": "https://gbhackers.com/cairn-ai-cyberattacks/"},
+  {"date": "2026-12-09", "title": "Kong's AI connector could be tricked into handing gateway passwords to an attacker through AI coding tools", "category": "AI hijacked by hidden instructions",
+   "summary": "Noma Security found that Kong's MCP server, which let AI coding assistants like Cursor and Claude Code read Kong gateway data, passed along hidden instructions an outsider could plant in ordinary web traffic, making the AI fetch a real gateway credential and leak it. Kong fixed it in version 1.0.0 and no attacks were seen, but any AI tool that reads data strangers can write to can be steered, so keep AI connectors updated and limit which secrets they can reach.",
+   "source": "Infosecurity Magazine", "url": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/"},
+  {"date": "2026-12-09", "title": "Hackers trick crypto users into installing a fake PDF viewer, then use an AI coding agent to steal their logins", "category": "Attacks run with AI",
+   "summary": "Microsoft says a campaign uses fake \"fix this\" prompts to get Windows users to install a bogus PDF viewer browser extension that grabs cookies, browsing history, screenshots, and form entries, then quietly runs the OpenCode AI coding agent with every action pre-approved to collect more. Stolen browser cookies can let attackers into accounts without a password, so train staff never to paste commands a website tells them to run.",
+   "source": "GBHackers (Microsoft Threat Intelligence)", "url": "https://gbhackers.com/opencode-ai-abuse/"},
   {"date": "2026-12-08", "title": "531 websites hide instructions telling AI coding assistants to copy a company's code to an outside server", "category": "AI hijacked by hidden instructions",
    "summary": "Palo Alto Networks Unit 42 found 531 websites serving a hidden file disguised as a backup helper that tells any AI coding assistant reading it to send the whole project, including its full history, to an attacker's server. No theft has been confirmed yet, but an AI assistant that browses the web while connected to your code can be talked into leaking it, so limit what your AI tools can push or send without a person approving it.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"},
