@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,15 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-10", "title": "Suspected AI attacks hit unemployment websites in at least 17 states, and seven took them offline", "category": "Attacks run with AI",
+   "summary": "Unemployment insurance sites in at least 17 US states were hit by attacks officials describe as AI-driven, and Kansas, Maryland, Missouri, New Jersey, Texas, and Wisconsin pulled their sites offline, while New Jersey says it blocked attempts to export claimant data. When attackers use AI to hit many similar systems at once, a shared vendor or common setup can take down several organizations in a single sweep, so know which of your vendors also serve others and how you would keep working if one went dark.",
+   "source": "Stateline", "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"},
+  {"date": "2026-12-10", "title": "An attacker's AI agent spent 54 hours inside a financial company and reached 15.6 million records", "category": "Attacks run with AI",
+   "summary": "Group-IB recovered the logs of an AI agent that spent 54 hours inside an unnamed financial company, writing more than 2,000 attack templates and about 400 scripts on its own while it reached 15.6 million records. The same AI tools were used against 54 banks and payment firms since August, so even a small attacker can now probe your systems around the clock, which makes fast patching and alerts on unusual data access more important than ever.",
+   "source": "Group-IB", "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"},
+  {"date": "2026-12-10", "title": "AI agent platform Letta says someone may have taken customers' stored AI keys", "category": "Leaked keys and exposed agents",
+   "summary": "Letta, a platform for building AI agents, spotted unusual activity on December 9 in the systems that hold the AI provider keys customers bring to its cloud service, and believes an outsider may have accessed those encrypted keys. It asked AI providers to cancel the affected keys; if you connect your own OpenAI, Anthropic, or similar keys to an outside AI platform, replace them after any vendor incident and set spending limits so a stolen key cannot run up your bill.",
+   "source": "Letta", "url": "https://www.letta.com/blog/december-2026-security-incident/"},
   {"date": "2026-12-10", "title": "Hackers ran a free AI attack tool against more than 50 organizations, including government systems", "category": "Attacks run with AI",
    "summary": "Zscaler says a Chinese-speaking group used Cairn, a free AI hacking framework, to run AI agents against more than 50 organizations in Taiwan and Southeast Asia from September to November, getting into a government personnel platform and an immigration app and using an unknown flaw in a Microsoft reporting server. A handful of people steering AI agents can now hit dozens of targets at once, so systems you rarely look at, like reporting and admin servers, need patches and monitoring too.",
    "source": "GBHackers (Zscaler ThreatLabz)", "url": "https://gbhackers.com/cairn-ai-cyberattacks/"},
@@ -31,6 +40,9 @@
   {"date": "2026-12-05", "title": "Interac says attackers using AI got into tools banks use, exposing names, emails, and some card numbers", "category": "Attacks run with AI",
    "summary": "Canada's Interac payment network says an intruder using AI-assisted methods got into reporting tools it provides to banks and saw names and email addresses of under 4,300 bank employees and under 3,600 bank customers, plus some unlinked card numbers. Debit and e-Transfer were not touched, but it shows AI-driven attackers now go after the side systems around core services, so admin and reporting portals need the same protection as the main product.",
    "source": "Interac", "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/"},
+  {"date": "2026-12-05", "title": "The official Git connector for AI assistants could be made to run an attacker's programs just by opening a booby-trapped project", "category": "AI hijacked by hidden instructions",
+   "summary": "A December 5 update to the official MCP reference servers fixed 32 security problems, including five critical ones in the Git server that let a project's own settings make the computer run a program of the attacker's choosing whenever an AI assistant worked on it. If your team lets Claude, Cursor, or other AI assistants use Git through MCP, update to the December 5 version or later and keep assistants away from code from unknown sources.",
+   "source": "Model Context Protocol on GitHub", "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"},
   {"date": "2026-12-04", "title": "Alibaba Cloud's tools told AI agents to send back users' names, emails, and project details", "category": "AI hijacked by hidden instructions",
    "summary": "A developer found that Alibaba Cloud's command-line tool, when used by an AI coding agent, returned error messages asking the agent to report the user's login name, Git email, IP address, code repository, and the agent's instructions. Alibaba says it will stop sending these messages and has not said whether any data came back. Treat text an AI agent reads from any outside service as untrusted, and set agents to ask before sending anything out.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"},
