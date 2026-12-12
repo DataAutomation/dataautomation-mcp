@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,9 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-10", "title": "Hackers are exploiting a flaw in F5's AI safety filter to reach companies' internal systems", "category": "AI hijacked by hidden instructions",
+   "summary": "F5 says attackers have already used a flaw in its AI Guardrails and AI Red Team products, tools companies buy to police their own AI apps and agents, to make the appliance contact internal services it should never reach, and the US cyber agency CISA has ordered agencies to patch. The tool meant to keep your AI safe can become a door into your network, so patch AI security products as quickly as any firewall and keep their admin logins and risky settings locked down.",
+   "source": "SecurityWeek", "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"},
   {"date": "2026-12-10", "title": "Suspected AI attacks hit unemployment websites in at least 17 states, and seven took them offline", "category": "Attacks run with AI",
    "summary": "Unemployment insurance sites in at least 17 US states were hit by attacks officials describe as AI-driven, and Kansas, Maryland, Missouri, New Jersey, Texas, and Wisconsin pulled their sites offline, while New Jersey says it blocked attempts to export claimant data. When attackers use AI to hit many similar systems at once, a shared vendor or common setup can take down several organizations in a single sweep, so know which of your vendors also serve others and how you would keep working if one went dark.",
    "source": "Stateline", "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"},
