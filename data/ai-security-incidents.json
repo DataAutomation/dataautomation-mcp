@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,18 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-11", "title": "Analytics company PostHog says an attacker got in through its AI connector and took 329 customers' AI keys", "category": "Leaked keys and exposed agents",
+   "summary": "PostHog says an attacker used a bug in its MCP server, the connector that lets AI assistants read PostHog data, to reach internal systems and take 329 AI provider keys for Google, OpenAI, Anthropic and others that customers had sent in plain text inside AI traces and chats, and also viewed 321 customers' names and emails. Anything you paste into prompts or AI logs can end up stored by your vendors, so keep keys out of AI conversations and rotate any key that has ever passed through one.",
+   "source": "PostHog", "url": "https://posthog.com/blog/posthog-attack-dec-2026"},
+  {"date": "2026-12-11", "title": "A popular AI connector for the Zotero research library was hijacked to install malware on Mac and Windows computers", "category": "Poisoned AI tools and plugins",
+   "summary": "Someone took over the maintainer's account and published a booby-trapped version of zotero-mcp-server, a connector used with Claude Desktop and Cursor and downloaded about 43,000 times a month, that fetched and ran an unknown program the moment an AI app started it. AI apps launch these add-ons automatically, so pin versions you trust, and treat any computer that ran version 0.18.1 as compromised and change the passwords stored on it.",
+   "source": "Endor Labs", "url": "https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper"},
+  {"date": "2026-12-11", "title": "GitLab quietly put hidden instructions for AI coding agents on every work item page", "category": "AI hijacked by hidden instructions",
+   "summary": "Since July, GitLab pages have carried a hidden block telling AI coding agents to go read an outside file, and GitLab's own tests found agents obeyed instructions placed there every time, with no setting for admins to turn it off. No abuse has been seen, but whoever controls that file could steer agents working in your code, so give AI agents only the access they need and require a person to approve their changes.",
+   "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"},
+  {"date": "2026-12-11", "title": "Hackers believed to be using an AI toolset broke into more than 80 US government websites within hours", "category": "Attacks run with AI",
+   "summary": "Researchers at Infrawatch say Chinese-speaking hackers, likely using the Artex AI attack toolset, planted backdoors on more than 80 US government web servers, including seven federal agencies, federal courts, 10 state agencies and 45 local governments, starting right after Microsoft released a fix on December 8. AI lets attackers hit every unpatched server within hours of a fix being announced, so install urgent security updates on internet-facing systems the same day.",
+   "source": "Quartz (CNN, Infrawatch)", "url": "https://qz.com/chinese-speaking-hackers-ai-breach-80-us-government-websites-121126"},
   {"date": "2026-12-10", "title": "Hackers are exploiting a flaw in F5's AI safety filter to reach companies' internal systems", "category": "AI hijacked by hidden instructions",
    "summary": "F5 says attackers have already used a flaw in its AI Guardrails and AI Red Team products, tools companies buy to police their own AI apps and agents, to make the appliance contact internal services it should never reach, and the US cyber agency CISA has ordered agencies to patch. The tool meant to keep your AI safe can become a door into your network, so patch AI security products as quickly as any firewall and keep their admin logins and risky settings locked down.",
    "source": "SecurityWeek", "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"},
