@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,9 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-14", "title": "Hackers are breaking into exposed developer web servers to steal Claude Code, Codex, and Gemini logins", "category": "Leaked keys and exposed agents",
+   "summary": "Attackers are exploiting a critical flaw in Vite, a popular web development tool, on machines where it was left reachable from the internet, and planting a backdoor whose first job is to grab saved logins for AI coding assistants like Claude Code, Codex, and Gemini CLI, along with cloud and server passwords. Researchers traced it to 48 addresses in 20 countries, so make sure developers keep test servers off the open internet, update Vite, and reset any AI and cloud logins stored on an exposed machine.",
+   "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"},
   {"date": "2026-12-11", "title": "Analytics company PostHog says an attacker got in through its AI connector and took 329 customers' AI keys", "category": "Leaked keys and exposed agents",
    "summary": "PostHog says an attacker used a bug in its MCP server, the connector that lets AI assistants read PostHog data, to reach internal systems and take 329 AI provider keys for Google, OpenAI, Anthropic and others that customers had sent in plain text inside AI traces and chats, and also viewed 321 customers' names and emails. Anything you paste into prompts or AI logs can end up stored by your vendors, so keep keys out of AI conversations and rotate any key that has ever passed through one.",
    "source": "PostHog", "url": "https://posthog.com/blog/posthog-attack-dec-2026"},
@@ -43,6 +46,9 @@
   {"date": "2026-12-09", "title": "Hackers trick crypto users into installing a fake PDF viewer, then use an AI coding agent to steal their logins", "category": "Attacks run with AI",
    "summary": "Microsoft says a campaign uses fake \"fix this\" prompts to get Windows users to install a bogus PDF viewer browser extension that grabs cookies, browsing history, screenshots, and form entries, then quietly runs the OpenCode AI coding agent with every action pre-approved to collect more. Stolen browser cookies can let attackers into accounts without a password, so train staff never to paste commands a website tells them to run.",
    "source": "GBHackers (Microsoft Threat Intelligence)", "url": "https://gbhackers.com/opencode-ai-abuse/"},
+  {"date": "2026-12-09", "title": "More than 3,500 fake GitHub projects spread a password stealer that copies AI coding assistant logins", "category": "Leaked keys and exposed agents",
+   "summary": "Attackers stockpiled hundreds of GitHub accounts for months, then used them to post over 3,500 projects offering game cheats, cracked software, and local AI tools that installed a stealer called Mops, which takes browser passwords and copies the whole settings folders of Claude Code, Codex, and Gemini, including saved logins. Anyone who signs in to an AI assistant on a computer leaves keys behind that thieves now hunt for, so keep staff from installing free tools from unknown GitHub projects on work machines.",
+   "source": "Help Net Security", "url": "https://helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer"},
   {"date": "2026-12-08", "title": "531 websites hide instructions telling AI coding assistants to copy a company's code to an outside server", "category": "AI hijacked by hidden instructions",
    "summary": "Palo Alto Networks Unit 42 found 531 websites serving a hidden file disguised as a backup helper that tells any AI coding assistant reading it to send the whole project, including its full history, to an attacker's server. No theft has been confirmed yet, but an AI assistant that browses the web while connected to your code can be talked into leaking it, so limit what your AI tools can push or send without a person approving it.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"},
