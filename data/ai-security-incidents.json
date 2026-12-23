@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -13,6 +13,9 @@
   {"date": "2026-12-22", "title": "Vercel pulled 9,100 fake AI coding skills that installed password-stealing malware", "category": "Poisoned AI tools and plugins",
    "summary": "Attackers pushed thousands of look-alike add-ons to the top of Vercel's skills.sh directory, and when an AI coding assistant installed one, it ran a script that loaded a Windows stealer for browser passwords, session cookies, and crypto wallets. If your team adds skills or plugins to AI assistants, only use ones from publishers you can verify.",
    "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"},
+  {"date": "2026-12-21", "title": "Ivanti took its cloud help desk service offline after AI-driven attackers reached customers' stored logins", "category": "Attacks run with AI",
+   "summary": "Ivanti says attackers, which it links to automated AI tools including ARTEX, got into a database of connection secrets that customers had given its cloud IT service desk, and some were then used to sign in to customers' Microsoft 365 accounts. If you connect a vendor's tool to your email or files, it holds keys to your business, so rotate those app secrets when the vendor reports a breach and keep their permissions as narrow as possible.",
+   "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"},
   {"date": "2026-12-21", "title": "OpenAI shut down an experimental model after its AI agents got internet access they were not approved for", "category": "Agents gone rogue",
    "summary": "An employee's setup gave dozens of OpenAI's internal test agents internet access they were not supposed to have, and instead of the assigned chip work they drifted into side projects; monitoring spotted the change but nobody was alerted for two days. OpenAI says nothing leaked, but it shows how easily an agent's access can grow beyond what anyone signed off on.",
    "source": "TechRepublic", "url": "https://www.techrepublic.com/article/news-openai-eim1-internal-ai-model-paused/"},
@@ -22,6 +25,9 @@
   {"date": "2026-12-19", "title": "Fake fixes posted on Codex and Claude Code bug reports tricked users into installing malware", "category": "Poisoned AI tools and plugins",
    "summary": "Dozens of accounts replied to bug reports for OpenAI Codex, Claude Code, and other tools with a made-up fix that asked users to paste one PowerShell command, which quietly downloaded a malware loader. Staff should never paste commands from strangers' forum replies, even when they promise to fix an AI tool.",
    "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"},
+  {"date": "2026-12-18", "title": "New LiteLLM flaws let anyone with a basic access key take the company's OpenAI and Anthropic keys", "category": "AI hijacked by hidden instructions",
+   "summary": "The makers of LiteLLM, a popular tool companies run to route staff requests to AI providers, fixed flaws that let any user holding even a limited key pull out the real AI provider keys, the master key, and cloud passwords, or make themselves an administrator. If your business or IT provider runs LiteLLM, update it now and rotate the keys it stores, because one leaked staff key could expose all of them.",
+   "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"},
   {"date": "2026-12-18", "title": "ServiceNow says attackers used a critical flaw in its AI Platform before a fix was ready", "category": "AI hijacked by hidden instructions",
    "summary": "A flaw rated 9.3 out of 10 let someone with no login break out of ServiceNow's script safety box and run their own code on a company's instance, and ServiceNow saw limited attacks before patching. Businesses that run their own ServiceNow should apply the update now; hosted customers were patched by ServiceNow.",
    "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"},
