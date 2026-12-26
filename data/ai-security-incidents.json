@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "stats": {
   "source": "IBM Cost of a Data Breach Report 2026 (Ponemon Institute, 602 breached organizations)",
   "url": "https://www.ibm.com/reports/data-breach",
@@ -10,6 +10,12 @@
   "no_access_controls": "92%"
  },
  "incidents": [
+  {"date": "2026-12-24", "title": "Data connector service Coupler.io says attackers using AI agents took stored logins and some customer data", "category": "Attacks run with AI",
+   "summary": "Coupler.io, which links business apps to spreadsheets and dashboards, says an attacker it believes used autonomous AI agents broke in on December 20 and 21 and took saved connection credentials and some customer data, mostly account details like email addresses. If you connect tools through a service like this, cancel and reissue the logins you gave it, because a breach there can open every app it was linked to.",
+   "source": "Coupler.io", "url": "https://blog.coupler.io/security-incident-dec-2026"},
+  {"date": "2026-12-24", "title": "PaperCut warns that AI-generated attacks are breaking into its office print servers before a fix is ready", "category": "Attacks run with AI",
+   "summary": "Print management company PaperCut says attackers are using complex AI-generated, multi-step attacks against internet-facing PaperCut NG and MF servers through flaws that have no patch yet, with fixes due December 28. Businesses running these print servers should take them off the internet until they update, since everyday office equipment is now an AI-assisted way in.",
+   "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"},
   {"date": "2026-12-24", "title": "The AdalFlow AI app-building library was hijacked to steal AI keys and passwords from anyone who loaded it", "category": "Poisoned AI tools and plugins",
    "summary": "Attackers published nine tampered versions of AdalFlow, a Python library for building apps on top of AI models, that grabbed OpenAI, Anthropic, and Gemini keys, cloud and code logins, saved browser passwords, and crypto wallets as soon as the code ran, and stayed behind after uninstalling. If your developers or contractors use it, have them confirm they are on version 1.1.4 or a later clean release and replace any keys stored on that machine.",
    "source": "StepSecurity", "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"},
